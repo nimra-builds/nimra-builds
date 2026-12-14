@@ -20,6 +20,14 @@ I'm an undergraduate AI student at the University of Engineering and Technology,
 - Basic OOP
 - Programming Fundamentals
 
+## 🎓 Education
+
+University of Engineering and Technology (UET), Lahore
+
+- Degree: BS Artificial Intelligence
+- Session: Spring 2026
+- Currently: Undergraduate Student
+
 ### 🎯 Interests
 - Artificial Intelligence
 - Software Development
@@ -37,8 +45,6 @@ I'm an undergraduate AI student at the University of Engineering and Technology,
 ## 🌱 My Journey
 
 Always curious, always learning, and building my foundation in technology.
-
----
 
 ## 📊 GitHub Statistics
 
