@@ -43,6 +43,11 @@ Always curious, always learning, and building my foundation in technology.
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nimra-builds&layout=compact&theme=tokyonight&hide_border=true)
 
+---
+
+## 📈 Contribution Activity
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=nimra-builds&theme=tokyo-night&hide_border=true)
 
 ⭐ *Thanks for visiting my profile!*
 
