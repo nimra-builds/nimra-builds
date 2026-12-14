@@ -25,5 +25,16 @@ I'm an undergraduate AI student at the University of Engineering and Technology,
 ### 📫 Contact
 - Email: nimramunj@gmail.com
 
----
-*Learning and growing, one line of code at a time.*
+
+## 💻 Technologies & Tools
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## 🌱 My Journey
+
+Always curious, always learning, and building my foundation in technology.
+
+
+⭐ *Thanks for visiting my profile!*
+
