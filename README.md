@@ -35,6 +35,14 @@ I'm an undergraduate AI student at the University of Engineering and Technology,
 
 Always curious, always learning, and building my foundation in technology.
 
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nimra-builds&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nimra-builds&layout=compact&theme=tokyonight&hide_border=true)
+
 
 ⭐ *Thanks for visiting my profile!*
 
