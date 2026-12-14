@@ -1,3 +1,6 @@
+![Nimra Amjad Banner](./GITHUBBANNER.jpeg)
+
+---
 # Hi, I'm Nimra Amjad 👋
 
 ### Artificial Intelligence Undergraduate | UET Lahore
