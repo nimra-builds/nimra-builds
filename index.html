@@ -1,10 +1,11 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nimra Amjad | GitHub Portfolio</title>
+<title>Nimra Amjad | E-Portfolio</title>
 
 <style>
 * {
@@ -48,13 +49,14 @@ header {
 
 nav {
     display: flex;
-    gap: 24px;
+    flex-wrap: wrap;
+    gap: 18px;
 }
 
 nav a {
     color: #c9d1d9;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 13px;
 }
 
 nav a:hover {
@@ -67,7 +69,7 @@ nav a:hover {
     margin: 45px auto;
     padding: 0 25px;
     display: grid;
-    grid-template-columns: 290px 1fr;
+    grid-template-columns: 270px 1fr;
     gap: 35px;
 }
 
@@ -77,8 +79,8 @@ nav a:hover {
 }
 
 .avatar {
-    width: 230px;
-    height: 230px;
+    width: 210px;
+    height: 210px;
     border-radius: 50%;
     border: 1px solid #30363d;
     display: block;
@@ -92,7 +94,7 @@ nav a:hover {
 
 .username {
     color: #8b949e;
-    font-size: 19px;
+    font-size: 18px;
     margin-bottom: 18px;
 }
 
@@ -146,20 +148,37 @@ nav a:hover {
     font-size: 15px;
 }
 
-/* Education */
-.education-card {
+/* Cards */
+.education-card,
+.project-card,
+.work-card,
+.achievement-card {
     background: #161b22;
     border: 1px solid #30363d;
-    padding: 20px;
     border-radius: 7px;
+    padding: 20px;
+    margin-bottom: 15px;
+    transition: 0.2s;
 }
 
-.education-card h3 {
+.education-card:hover,
+.project-card:hover,
+.work-card:hover,
+.achievement-card:hover {
+    border-color: #3fb950;
+}
+
+.education-card h3,
+.work-card h3,
+.achievement-card h3 {
     color: #3fb950;
-    margin-bottom: 8px;
+    margin-bottom: 9px;
 }
 
-.education-card p {
+.education-card p,
+.project-card p,
+.work-card p,
+.achievement-card p {
     color: #c9d1d9;
     line-height: 1.7;
     font-size: 14px;
@@ -182,35 +201,16 @@ nav a:hover {
 }
 
 /* Projects */
-.project-card {
-    background: #161b22;
-    border: 1px solid #30363d;
-    border-radius: 7px;
-    padding: 20px;
-    margin-bottom: 15px;
-    transition: 0.2s;
-}
-
-.project-card:hover {
-    border-color: #3fb950;
-    transform: translateY(-3px);
-}
-
 .project-card h3 {
     color: #58a6ff;
     font-size: 17px;
     margin-bottom: 10px;
 }
 
-.project-card p {
-    color: #c9d1d9;
-    line-height: 1.7;
-    font-size: 14px;
-}
-
 .tag {
     display: inline-block;
     margin-top: 13px;
+    margin-right: 5px;
     color: #3fb950;
     font-size: 12px;
     background: #12261e;
@@ -251,9 +251,8 @@ footer {
     }
 
     nav {
-        flex-wrap: wrap;
         justify-content: center;
-        gap: 14px;
+        gap: 13px;
     }
 
     .container {
@@ -284,6 +283,8 @@ footer {
         <a href="#education">Education</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#academic">Academic Work</a>
+        <a href="#achievements">Achievements</a>
         <a href="#contact">Contact</a>
     </nav>
 </header>
@@ -296,22 +297,24 @@ footer {
         <img
             class="avatar"
             src="https://github.com/nimra-builds.png"
-            alt="Nimra Amjad GitHub profile picture">
+            alt="Nimra Amjad profile picture">
 
         <h1>Nimra Amjad</h1>
 
         <p class="username">nimra-builds</p>
 
-       <p class="bio">
-    AI Undergraduate | UET Lahore
-    <br>
-    Aspiring Developer | C++ Enthusiast
-    <br>
-    Curious Learner & Problem Solver
-</p>
+        <p class="bio">
+            AI Undergraduate | UET Lahore
+            <br>
+            Aspiring Developer | C++ Enthusiast
+            <br>
+            Curious Learner & Problem Solver
+        </p>
+
         <a class="github-btn"
            href="https://github.com/nimra-builds"
-           target="_blank">
+           target="_blank"
+           rel="noopener noreferrer">
             Visit GitHub Profile
         </a>
 
@@ -320,33 +323,29 @@ footer {
     <!-- MAIN CONTENT -->
     <main class="content">
 
-       
+        <!-- ABOUT ME -->
+        <section class="section" id="about">
 
-<section class="section" id="about">
+            <h2 class="section-title">
+                <span>01.</span> About Me
+            </h2>
 
-    <h2 class="section-title">
-        <span>01.</span> About Me
-    </h2>
+            <p class="about-text">
+                Hello! I'm <strong>Nimra Amjad</strong>, an
+                Artificial Intelligence undergraduate at UET Lahore.
 
-    <p class="about-text">
-        Hello! I'm <strong>Nimra Amjad</strong>, an Artificial
-        Intelligence undergraduate at UET Lahore.
+                <br><br>
 
-        <br><br>
+                I'm interested in programming, technology,
+                and problem-solving. Currently, I'm developing
+                my skills in C++, Object-Oriented Programming,
+                and Artificial Intelligence.
 
-        I'm passionate about programming, technology, and
-        problem-solving. Currently, I'm strengthening my
-        skills in C++, Object-Oriented Programming, and
-        exploring the world of Artificial Intelligence.
+            </p>
 
-        <br><br>
+        </section>
 
-        I believe in continuous learning and turning ideas
-        into practical skills.
-    </p>
-
-</section>
-
+        <!-- EDUCATION -->
         <section class="section" id="education">
 
             <h2 class="section-title">
@@ -369,6 +368,7 @@ footer {
 
         </section>
 
+        <!-- SKILLS -->
         <section class="section" id="skills">
 
             <h2 class="section-title">
@@ -389,6 +389,7 @@ footer {
 
         </section>
 
+        <!-- UNIVERSITY PROJECTS -->
         <section class="section" id="projects">
 
             <h2 class="section-title">
@@ -419,10 +420,73 @@ footer {
 
         </section>
 
-        <section class="section">
+        <!-- ACADEMIC WORK -->
+        <section class="section" id="academic">
 
             <h2 class="section-title">
-                <span>05.</span> Interests
+                <span>05.</span> Academic Work
+            </h2>
+
+            <div class="work-card">
+
+                <h3>Programming Assignments</h3>
+
+                <p>
+                    Selected programming assignments and practical
+                    coursework completed during my university studies.
+                </p>
+
+                <span class="tag">Coursework</span>
+                <span class="tag">Programming</span>
+
+            </div>
+
+            <div class="work-card">
+
+                <h3>Presentations & Reports</h3>
+
+                <p>
+                    Academic presentations, reports, and other
+                    learning materials prepared as part of
+                    university coursework.
+                </p>
+
+                <span class="tag">Presentations</span>
+                <span class="tag">Academic Work</span>
+
+            </div>
+
+        </section>
+
+        <!-- ACHIEVEMENTS -->
+        <section class="section" id="achievements">
+
+            <h2 class="section-title">
+                <span>06.</span> Certificates & Achievements
+            </h2>
+
+            <div class="achievement-card">
+
+                <h3>Learning & Development</h3>
+
+                <p>
+                    This section will showcase certificates,
+                    academic achievements, and professional
+                    learning milestones as I continue developing
+                    my skills.
+                </p>
+
+                <span class="tag">Continuous Learning</span>
+
+            </div>
+
+        </section>
+
+        <!-- INTERESTS -->
+        <section class="section" id="interests">
+
+            <h2 class="section-title">
+                <span>07.</span> Interests
             </h2>
 
             <p class="interests">
@@ -434,45 +498,42 @@ footer {
 
         </section>
 
-       
-<section class="section contact" id="contact">
+        <!-- CONTACT -->
+        <section class="section contact" id="contact">
 
-    <h2 class="section-title">
-        <span>06.</span> Connect With Me
-    </h2>
+            <h2 class="section-title">
+                <span>08.</span> Connect With Me
+            </h2>
 
-    <p class="about-text">
-        Feel free to connect with me!
+            <p class="about-text">
+                Feel free to connect with me!
 
-        <br><br>
+                <br><br>
 
-        <strong>Email:</strong>
-        <a href="mailto:nimramunj@gmail.com">
-            nimramunj@gmail.com
-        </a>
+                <strong>Email:</strong>
+                <a href="mailto:nimramunj@gmail.com">
+                    nimramunj@gmail.com
+                </a>
 
-        <br><br>
+                <br><br>
 
-        <strong>GitHub:</strong>
-        <a href="https://github.com/nimra-builds"
-           target="_blank">
-            github.com/nimra-builds
-        </a>
-    </p>
+                <strong>GitHub:</strong>
+                <a href="https://github.com/nimra-builds"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    github.com/nimra-builds
+                </a>
+            </p>
 
-</section>
-
+        </section>
 
     </main>
 
 </div>
 
 <footer>
-    © 2026 Nimra Amjad | Built with HTML and CSS
+    © 2026 Nimra Amjad | Academic E-Portfolio
 </footer>
 
 </body>
 </html>
-
-
-           
