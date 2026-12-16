@@ -1,24 +1,27 @@
 ![Nimra Amjad Banner](./GITHUBBANNER.jpeg)
 
 ---
-# Hi, I'm Nimra Amjad 👋
+# Hi, I'm Nimra Amjad 
 
 ### Artificial Intelligence Undergraduate | UET Lahore
 
-Welcome to my GitHub profile!
-
-I'm an undergraduate AI student at the University of Engineering and Technology, Lahore, interested in programming, technology, and software development.
-
+I'm an undergraduate student pursuing a Bachelor's degree in Artificial Intelligence at the University of Engineering and Technology, Lahore. 
+Currently building my programming skills with C++ and exploring Object-Oriented Programming, problem-solving, and the fundamentals of software developments.
+Interested in learning, creating, and exploring the world of Artificial Intelligence.
 ### 👩🏻‍💻 About Me
-- 🎓 BS Artificial Intelligence — UET Lahore
-- 💻 Working with C++
-- 🧠 Learning Object-Oriented Programming
-- ✨ Interested in exploring Artificial Intelligence
+-  BS Artificial Intelligence — UET Lahore
+-  Currently working with C++
+-  Exploring Object-Oriented Programming
+-  Interested in exploring Artificial Intelligence
 
 ### 🛠️ Skills
-- C++
-- Basic OOP
-- Programming Fundamentals
+- **Language:** C++
+- **Concepts:** Basic OOP
+- **Fundamental:** Programming Fundamentals
+
+## 🚀 Projects
+
+- C++ University Projects
 
 ## 🎓 Education
 
@@ -33,8 +36,10 @@ University of Engineering and Technology (UET), Lahore
 - Software Development
 - Problem Solving
 
-### 📫 Contact
+## 📫 Connect With Me
+
 - Email: nimramunj@gmail.com
+- GitHub: [Nimra Amjad](https://github.com/nimra-builds)
 
 
 ## 💻 Technologies & Tools
