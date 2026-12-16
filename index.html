@@ -2,261 +2,468 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nimra Amjad | AI Student & Developer</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nimra Amjad | GitHub Portfolio</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #0b1120;
-            color: #e5e7eb;
-            line-height: 1.7;
-        }
+html {
+    scroll-behavior: smooth;
+}
 
-        header {
-            background: #111827;
-            padding: 20px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
+body {
+    background: #0d1117;
+    color: #e6edf3;
+    font-family: Arial, sans-serif;
+}
 
-        .logo {
-            color: #34d399;
-            font-size: 23px;
-            font-weight: bold;
-        }
+/* Navigation */
+header {
+    background: #161b22;
+    border-bottom: 1px solid #30363d;
+    padding: 17px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 22px;
-            font-size: 14px;
-        }
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #e6edf3;
+}
 
-        nav a:hover {
-            color: #34d399;
-        }
+.logo span {
+    color: #3fb950;
+}
 
-        section {
-            padding: 85px 10%;
-        }
+nav {
+    display: flex;
+    gap: 24px;
+}
 
-        .hero {
-            min-height: 85vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: flex-start;
-            background: linear-gradient(135deg, #0b1120, #102b35);
-        }
+nav a {
+    color: #c9d1d9;
+    text-decoration: none;
+    font-size: 14px;
+}
 
-        .hero h1 {
-            font-size: clamp(38px, 7vw, 65px);
-            margin-bottom: 12px;
-        }
+nav a:hover {
+    color: #3fb950;
+}
 
-        .hero h1 span {
-            color: #34d399;
-        }
+/* Main layout */
+.container {
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: 290px 1fr;
+    gap: 35px;
+}
 
-        .hero h2 {
-            color: #9ca3af;
-            font-size: 23px;
-            margin-bottom: 18px;
-        }
+/* Profile sidebar */
+.profile {
+    text-align: left;
+}
 
-        .hero p {
-            max-width: 650px;
-            color: #cbd5e1;
-            margin-bottom: 25px;
-        }
+.avatar {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    border: 1px solid #30363d;
+    display: block;
+    margin-bottom: 20px;
+}
 
-        .btn {
-            display: inline-block;
-            background: #10b981;
-            color: #07111e;
-            padding: 12px 25px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: bold;
-        }
+.profile h1 {
+    font-size: 25px;
+    margin-bottom: 4px;
+}
 
-        .btn:hover {
-            background: #34d399;
-        }
+.username {
+    color: #8b949e;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
 
-        .section-title {
-            color: #34d399;
-            font-size: 32px;
-            margin-bottom: 25px;
-        }
+.bio {
+    color: #c9d1d9;
+    line-height: 1.7;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
 
-        .about p {
-            max-width: 800px;
-            color: #cbd5e1;
-        }
+.github-btn {
+    display: block;
+    text-align: center;
+    padding: 9px;
+    background: #21262d;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    color: #e6edf3;
+    text-decoration: none;
+    font-size: 14px;
+}
 
-        .skills-container {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
+.github-btn:hover {
+    border-color: #3fb950;
+}
 
-        .skill {
-            background: #172638;
-            border: 1px solid #10b981;
-            padding: 15px 30px;
-            border-radius: 8px;
-            color: #34d399;
-            font-weight: bold;
-        }
+/* Main content */
+.content {
+    min-width: 0;
+}
 
-        .project-card {
-            background: #172638;
-            border: 1px solid #263b4b;
-            padding: 25px;
-            border-radius: 10px;
-            max-width: 650px;
-        }
+.section {
+    margin-bottom: 38px;
+    scroll-margin-top: 90px;
+}
 
-        .project-card h3 {
-            color: #34d399;
-            margin-bottom: 10px;
-        }
+.section-title {
+    font-size: 21px;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 13px;
+    margin-bottom: 20px;
+}
 
-        .project-card p {
-            color: #cbd5e1;
-        }
+.section-title span {
+    color: #3fb950;
+}
 
-        .contact p {
-            margin-bottom: 20px;
-            color: #cbd5e1;
-        }
+.about-text {
+    color: #c9d1d9;
+    line-height: 1.9;
+    font-size: 15px;
+}
 
-        footer {
-            text-align: center;
-            padding: 25px;
-            background: #111827;
-            color: #9ca3af;
-        }
+/* Education */
+.education-card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    padding: 20px;
+    border-radius: 7px;
+}
 
-        @media (max-width: 650px) {
-            header {
-                flex-direction: column;
-                gap: 12px;
-            }
+.education-card h3 {
+    color: #3fb950;
+    margin-bottom: 8px;
+}
 
-            nav a {
-                margin: 0 7px;
-                font-size: 12px;
-            }
+.education-card p {
+    color: #c9d1d9;
+    line-height: 1.7;
+    font-size: 14px;
+}
 
-            section {
-                padding: 65px 7%;
-            }
-        }
-    </style>
+/* Skills */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill {
+    padding: 8px 15px;
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 20px;
+    color: #3fb950;
+    font-size: 13px;
+}
+
+/* Projects */
+.project-card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 7px;
+    padding: 20px;
+    margin-bottom: 15px;
+    transition: 0.2s;
+}
+
+.project-card:hover {
+    border-color: #3fb950;
+    transform: translateY(-3px);
+}
+
+.project-card h3 {
+    color: #58a6ff;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #c9d1d9;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.tag {
+    display: inline-block;
+    margin-top: 13px;
+    color: #3fb950;
+    font-size: 12px;
+    background: #12261e;
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+/* Interests */
+.interests {
+    color: #c9d1d9;
+    line-height: 2;
+}
+
+/* Contact */
+.contact a {
+    color: #58a6ff;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    border-top: 1px solid #30363d;
+    padding: 25px;
+    color: #8b949e;
+    font-size: 13px;
+}
+
+/* Mobile */
+@media(max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        margin-top: 30px;
+    }
+
+    .profile {
+        text-align: center;
+    }
+
+    .avatar {
+        margin: 0 auto 20px;
+        width: 180px;
+        height: 180px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <div class="logo">Nimra.</div>
+<header>
+    <div class="logo">Nimra<span>.</span></div>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+    <nav>
+        <a href="#about">Overview</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-    <section class="hero" id="home">
-        <h1>Hi, I'm <span>Nimra Amjad</span></h1>
+<div class="container">
 
-        <h2>Artificial Intelligence Undergraduate</h2>
+    <!-- PROFILE SIDEBAR -->
+    <aside class="profile">
 
-        <p>
+        <img
+            class="avatar"
+            src="https://github.com/nimra-builds.png"
+            alt="Nimra Amjad GitHub profile picture">
+
+        <h1>Nimra Amjad</h1>
+
+        <p class="username">nimra-builds</p>
+
+        <p class="bio">
             BS Artificial Intelligence Student at UET Lahore.
-            Passionate about programming, problem-solving,
-            and exploring the world of Artificial Intelligence
-            and Software Development.
+            Learning C++ and Object-Oriented Programming.
+            Exploring AI and Software Development.
         </p>
 
-        <a href="#about" class="btn">Explore My Portfolio</a>
-    </section>
-
-    <section class="about" id="about">
-        <h2 class="section-title">About Me</h2>
-
-        <p>
-            I am an Artificial Intelligence undergraduate at
-            the University of Engineering and Technology, Lahore.
-            I enjoy learning programming concepts, developing
-            logical thinking, and building my technical skills.
-            Currently, I am focusing on C++, Object-Oriented
-            Programming, and exploring Artificial Intelligence.
-        </p>
-    </section>
-
-    <section id="skills">
-        <h2 class="section-title">My Skills</h2>
-
-        <div class="skills-container">
-            <div class="skill">C Programming</div>
-            <div class="skill">C++</div>
-            <div class="skill">HTML</div>
-            <div class="skill">Object-Oriented Programming</div>
-            <div class="skill">Problem Solving</div>
-        </div>
-    </section>
-
-    <section id="projects">
-        <h2 class="section-title">My Projects</h2>
-
-        <div class="project-card">
-            <h3>Smart Solar Energy Management System</h3>
-
-            <p>
-                A C++ project focused on smart energy management,
-                including battery management, energy consumption,
-                and grid interaction.
-            </p>
-        </div>
-    </section>
-
-    <section class="contact" id="contact">
-        <h2 class="section-title">Let's Connect</h2>
-
-        <p>
-            Interested in programming, technology,
-            and learning new things.
-        </p>
-
-        <a
-            href="https://github.com/nimra-builds"
-            target="_blank"
-            class="btn">
-            Visit My GitHub
+        <a class="github-btn"
+           href="https://github.com/nimra-builds"
+           target="_blank">
+            Visit GitHub Profile
         </a>
-    </section>
 
-    <footer>
-        <p>© 2026 Nimra Amjad | Built with HTML & CSS</p>
-    </footer>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+        <section class="section" id="about">
+
+            <h2 class="section-title">
+                <span>01.</span> About Me
+            </h2>
+
+            <p class="about-text">
+                Hello! I'm Nimra Amjad, an Artificial Intelligence
+                undergraduate at the University of Engineering
+                and Technology, Lahore.
+
+                <br><br>
+
+                I am passionate about programming, logical thinking,
+                and understanding how technology works. I enjoy
+                learning new concepts, solving programming problems,
+                and developing my technical skills.
+
+                <br><br>
+
+                Currently, I am focusing on C++, Object-Oriented
+                Programming, and strengthening my foundations
+                in computer science while exploring Artificial
+                Intelligence and Software Development.
+            </p>
+
+        </section>
+
+        <section class="section" id="education">
+
+            <h2 class="section-title">
+                <span>02.</span> Education
+            </h2>
+
+            <div class="education-card">
+
+                <h3>University of Engineering and Technology</h3>
+
+                <p>
+                    Bachelor of Science in Artificial Intelligence
+                    <br>
+                    UET Lahore, Pakistan
+                    <br>
+                    Undergraduate Student
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="section" id="skills">
+
+            <h2 class="section-title">
+                <span>03.</span> Technical Skills
+            </h2>
+
+            <div class="skills">
+
+                <span class="skill">C Programming</span>
+                <span class="skill">C++</span>
+                <span class="skill">HTML</span>
+                <span class="skill">Object-Oriented Programming</span>
+                <span class="skill">Pointers</span>
+                <span class="skill">Arrays</span>
+                <span class="skill">Problem Solving</span>
+
+            </div>
+
+        </section>
+
+        <section class="section" id="projects">
+
+            <h2 class="section-title">
+                <span>04.</span> University Projects
+            </h2>
+
+            <div class="project-card">
+
+                <h3>C++ University Projects</h3>
+
+                <p>
+                    A collection of programming exercises and
+                    university coursework developed while learning
+                    C++ and Object-Oriented Programming.
+
+                    <br><br>
+
+                    Topics include classes and objects, constructors,
+                    operator overloading, inheritance, pointers,
+                    arrays, functions, and problem-solving.
+                </p>
+
+                <span class="tag">C++</span>
+                <span class="tag">OOP</span>
+                <span class="tag">Programming</span>
+
+            </div>
+
+        </section>
+
+        <section class="section">
+
+            <h2 class="section-title">
+                <span>05.</span> Interests
+            </h2>
+
+            <p class="interests">
+                Artificial Intelligence<br>
+                Software Development<br>
+                Programming and Problem Solving<br>
+                Learning New Technologies
+            </p>
+
+        </section>
+
+        <section class="section contact" id="contact">
+
+            <h2 class="section-title">
+                <span>06.</span> Connect With Me
+            </h2>
+
+            <p class="about-text">
+                Interested in technology, programming,
+                and collaborative learning.
+                <br><br>
+
+                GitHub:
+                <a href="https://github.com/nimra-builds"
+                   target="_blank">
+                    github.com/nimra-builds
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+</div>
+
+<footer>
+    © 2026 Nimra Amjad | Built with HTML and CSS
+</footer>
 
 </body>
 </html>
+
+
+           
